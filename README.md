@@ -1,95 +1,47 @@
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="Muerzy — builder's toolkit control plane" src="./assets/hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/muerzy-dark.svg">
+  <img src="./assets/muerzy-light.svg" width="100%" alt="木二 · Muerzy">
 </picture>
+</p>
 
-<div align="center">
+**木二 · AI-Native 全栈与后端系统工程师**<br>
+独立产品开发者 &nbsp;·&nbsp; [English](./README.en.md) &nbsp;·&nbsp; [作品集](https://project.reifyai.cn/) &nbsp;·&nbsp; [邮箱](mailto:muerzy@gmail.com)
 
-[![TypeScript](https://img.shields.io/badge/TYPESCRIPT-050a12?style=for-the-badge&logo=typescript&logoColor=00A7D1)](https://www.typescriptlang.org/)
-[![React](https://img.shields.io/badge/REACT-050a12?style=for-the-badge&logo=react&logoColor=E84A8A)](https://react.dev/)
-[![Tauri](https://img.shields.io/badge/TAURI-050a12?style=for-the-badge&logo=tauri&logoColor=00A7D1)](https://tauri.app/)
-[![Python](https://img.shields.io/badge/PYTHON-050a12?style=for-the-badge&logo=python&logoColor=E84A8A)](https://www.python.org/)
-[![Rust](https://img.shields.io/badge/RUST-050a12?style=for-the-badge&logo=rust&logoColor=00A7D1)](https://www.rust-lang.org/)
-[![Open Source](https://img.shields.io/badge/OPEN_SOURCE-050a12?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/muerzy?tab=repositories)
+主导预测市场分析平台 **PreAlpha** 的全栈研发，负责链上成交索引、实时数据可视化与 AI 异动分析。将大模型的结构化输出接入信号处理流程，由后端核对交易证据，判断哪些分析需要人工复核。
 
-高校计算机教师 · 全栈 / 游戏 / Web3 / AI 开发者，持续打造独立产品。<br>
-**每个项目独立可用，组合起来是一条完整的创造 - 扩展 - 发布闭环。**
+面向企业、高校及政府部门，专注于 **AI 原生系统研发与架构设计**，深入业务场景，负责从技术方案制定、原型验证到生产系统交付的全过程。
 
-</div>
+## <img src="./assets/prealpha.png" width="28" height="28" align="absmiddle" alt=""> PreAlpha
 
----
+PreAlpha 获得了 Opinion **Top Genesis Builder Track** 奖项资助。
 
-### `// ABOUT`
+PreAlpha 整合 **Opinion 和 Polymarket** 的交易数据与市场报价。交易者可以结合 SmartScore、已实现盈亏、事件胜率和最大回撤筛选钱包，追踪大额交易、多钱包集中建仓和跨平台价差。
 
-- 🎓 高校计算机教师，专注 AI 与 APP 构建
-- 💻 全栈 / 游戏 / Web3 / AI 开发者，持续打造独立产品
-- 🤖 热衷各行业应用开发与前沿 AI 技术研究
-- 💡 持续输出开源项目，追求技术深度与产品落地
-- 🏋️ 健身达人：撸铁、篮球、跑步、街头健身
-- 🎮 3A 游戏爱好者 & 自媒体创作者
-- 📚 持续学习最新知识 —— 求知欲是长久的快乐
-- 🎯 目标：可能性创造者 —— 把不存在，造进现实
+当多个钱包在同一市场集中建仓时，信号详情会列出各钱包的买入方向、成交价格和金额，方便交易者对照成交记录与结算规则核查 AI 简报。在策略沙盒中，交易者可以调整资金规模、钱包评分和胜率门槛，实时查看符合条件的信号。
 
----
+前端使用 **React 和 TypeScript** 构建钱包分析界面与实时信号流。后端基于 **Rust、Axum 和 PostgreSQL**，索引 BNB Chain 上的成交事件，将钱包地址与 Opinion 账户关联，再通过 SSE 推送新信号。
 
-### `// THE_CLOSED_LOOP`
+**两阶段 AI 工作流**先过滤常规对冲和调仓，再结合交易快照与结算条款分析异动原因。如果模型引用的钱包地址不在快照中，后端会拒绝这份分析。置信度偏低或条款有歧义时，系统会转交人工复核。
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/closed-loop-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/closed-loop-light.svg">
-  <img alt="Muerzy builder's loop: CREATE → EXTEND → SHIP" src="./assets/closed-loop-light.svg" width="100%">
-</picture>
+[产品主页](https://prealpha.trade/zh) &nbsp;·&nbsp; [实时信号](https://prealpha.trade/zh/signals) &nbsp;·&nbsp; [策略沙盒](https://prealpha.trade/zh/lab)
 
----
+## 独立开发
 
-### `// FLAGSHIP_SYSTEMS`
+作为独立开发者，已交付多套业务系统，负责产品设计、系统架构、全栈开发与上线运维。按业务需求划分模块，明确接口契约和验收标准，指导 AI 智能体实现具体功能，并通过代码审查与回归测试验证关键业务逻辑。
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <code>SHIP / 01</code>
-      <h3><a href="https://github.com/muerzy/sbti">sbti</a></h3>
-      <p>SBTI 开源版 —— 旗舰发布。</p>
-      <a href="https://github.com/muerzy/sbti/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/muerzy/sbti?style=flat-square&label=%E2%98%85&labelColor=0d1117&color=00A7D1"></a>
-    </td>
-    <td width="33%" valign="top">
-      <code>CREATE / 02</code>
-      <h3><a href="https://github.com/muerzy/plico">plico</a></h3>
-      <p>即开即写的轻量桌面编辑器，纯文本 + Markdown 双模式，自动保存、多文稿管理、一键导出（Tauri 2 · React · CodeMirror 6）。</p>
-      <a href="https://github.com/muerzy/plico/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/muerzy/plico?style=flat-square&label=%E2%98%85&labelColor=0d1117&color=00A7D1"></a>
-    </td>
-    <td width="33%" valign="top">
-      <code>EXTEND / 03</code>
-      <h3><a href="https://github.com/muerzy/ztools-plugin-plain-text">ztools-plugin-plain-text</a></h3>
-      <p>适用于 ztools 工具的纯文本插件。</p>
-      <a href="https://github.com/muerzy/ztools-plugin-plain-text/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/muerzy/ztools-plugin-plain-text?style=flat-square&label=%E2%98%85&labelColor=0d1117&color=E84A8A"></a>
-    </td>
-  </tr>
-</table>
+在客户项目中承担 **FDE（Forward Deployed Engineer）** 职责，与一线团队梳理业务流程、验证原型。负责**产品规划与技术决策**，根据业务目标确定优先级，兼顾交付周期、可靠性与维护成本。
 
----
+为政府部门、高校和企业开发业务协作与科研管理系统，以及数据可视化和数字孪生应用。面向个人用户和开发者的产品涵盖智能助手、效率工具、AIGC 内容创作、Web3 应用与游戏。
 
-### `// TECH_STACK`
+## 技术栈
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=windows,apple,linux,unity,unreal,blender,vscode,pycharm,idea,webstorm,react,vue,nextjs,nodejs,bun,vite,fastapi,django,flask,spring,c,cpp,rust,java,go,python,js,ts,cs,scala,mysql,dart,lua,kotlin,bash" alt="tech stack" />
-
-</div>
-
----
-
-### `// OPEN_CHANNEL`
-
-<div align="center">
-
-[![Website](https://img.shields.io/badge/WEBSITE-MUERZY.COM-050a12?style=for-the-badge&logo=About.me&logoColor=00A7D1)](https://muerzy.com)
-[![Email](https://img.shields.io/badge/MAIL-MUERZY%40GMAIL.COM-050a12?style=for-the-badge&logo=gmail&logoColor=E84A8A)](mailto:muerzy@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-MUERZY-050a12?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/muerzy)
-
-<sub>可能性创造者 · UTC+8 · 用代码编织世界 ✨</sub>
-
-</div>
-
-<!-- Hand-customized on top of profile-control-plane output. Re-running `profilectl build` overwrites this — re-merge manually. -->
+| 方向 | 技术与实践 |
+| --- | --- |
+| 开发语言 | TypeScript、Rust、C++、Go、Python、Rattle、Java |
+| AI 工程 | LangChain、Deep Agents、Agno、Pi Agent、llama.cpp |
+| 后端与数据 | Bun、Elysia、Node.js、Axum、Tokio、Zod、Serde、SQLx、PostgreSQL、MySQL |
+| 前端开发 | React、Next.js、TanStack Query、Tailwind CSS、Vite、Recharts |
+| Web3 开发 | BNB Smart Chain（EVM）、Solana、Safe 钱包、SIWE 签名登录、链上事件索引与交易追踪 |
+| 图形与游戏 | Three.js、WebGL、Unity、Unreal Engine、3D 建模与数字孪生 |
+| 系统与部署 | Ubuntu、Arch Linux、Omarchy、Docker Compose、systemd、Nginx、Caddy |
