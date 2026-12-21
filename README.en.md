@@ -6,7 +6,7 @@
 </p>
 
 **AI-Native Full-Stack & Backend Systems Engineer**<br>
-[简体中文](./README.md) &nbsp;·&nbsp; [Portfolio](https://project.reifyai.cn/) &nbsp;·&nbsp; [Email](mailto:muerzy@gmail.com)
+[简体中文](./README.zh.md) &nbsp;·&nbsp; [Portfolio](https://project.reifyai.cn/) &nbsp;·&nbsp; [Email](mailto:muerzy@gmail.com)
 
 Muerzy leads full-stack development at **PreAlpha**, building interactive dashboards, on-chain trade indexing services and AI workflows for prediction markets. The backend checks structured model outputs against trade records and routes uncertain cases to human reviewers.
 
