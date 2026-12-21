@@ -39,13 +39,13 @@ Muerzy independently built and delivered collaboration and research management s
 
 | Area | Technologies and practices |
 | --- | --- |
-| Languages | TypeScript, Rust, C++, Go, Python, Rattle, Java |
-| Agents and inference | LangChain, Deep Agents, Agno, Pi Agent, llama.cpp |
-| Backend and data | Bun, Elysia, Node.js, Axum, Tokio, Zod, Serde, SQLx, PostgreSQL, MySQL |
-| Frontend | React, Next.js, TanStack Query, Tailwind CSS, Vite, Recharts |
-| Web3 | BNB Smart Chain (EVM), Solana, Safe wallets, SIWE, event indexing, transaction tracking |
-| Graphics and games | Three.js, WebGL, Unity, Unreal Engine, Godot, Blender, sculta, Bob, 3D modeling, digital twins |
-| Systems | Ubuntu, Arch Linux, Omarchy, Docker Compose, systemd, Nginx, Caddy |
+| Languages | TypeScript, Rust, C++, C#, Go, Python, Java, Scala, Lua, Rattle |
+| Agents and LLM tools | LangChain, Deep Agents, Agno, Pi · llama.cpp, vLLM, Unsloth |
+| Backend and data | Bun, Node.js · Elysia, Axum, FastAPI · PostgreSQL, MySQL, Redis |
+| Frontend | React, Vue, Next.js · Tailwind CSS, Vite |
+| Web3 | BNB Smart Chain (EVM), Solana · Safe wallets, SIWE · On-chain indexing |
+| Graphics and games | Three.js, WebGL · Unity, Unreal Engine, Godot · Blender, Sculta, Bob |
+| Systems & Deployment | Linux (Ubuntu, Arch, Omarchy), Shell · Docker · Nginx, Caddy |
 
-Muerzy uses Codex (ChatGPT), Google Antigravity (Gemini), Pi Agent and Claude Code with third-party models.<br>
+Muerzy uses Codex (ChatGPT), Antigravity (Gemini), Pi Agent and Claude Code.<br>
 As of December 2026, personal use, tool development and project delivery account for over **110 billion tokens**.

@@ -38,13 +38,13 @@ PreAlpha 整合 **Opinion 和 Polymarket** 的交易数据与市场报价。交�
 
 | 方向 | 技术与实践 |
 | --- | --- |
-| 开发语言 | TypeScript、Rust、C++、Go、Python、Rattle、Java |
-| 智能体与推理 | LangChain、Deep Agents、Agno、Pi Agent、llama.cpp |
-| 后端与数据 | Bun、Elysia、Node.js、Axum、Tokio、Zod、Serde、SQLx、PostgreSQL、MySQL |
-| 前端开发 | React、Next.js、TanStack Query、Tailwind CSS、Vite、Recharts |
-| Web3 开发 | BNB Smart Chain（EVM）、Solana、Safe 钱包、SIWE 签名登录、链上事件索引与交易追踪 |
-| 图形与游戏 | Three.js、WebGL、Unity、Unreal Engine、Godot、Blender、sculta、Bob、3D 建模与数字孪生 |
-| 系统与部署 | Ubuntu、Arch Linux、Omarchy、Docker Compose、systemd、Nginx、Caddy |
+| 开发语言 | TypeScript、Rust、C++、C#、Go、Python、Java、Scala、Lua、Rattle |
+| 智能体与模型 | LangChain、Deep Agents、Agno、Pi · llama.cpp、vLLM、Unsloth |
+| 后端与数据 | Bun、Node.js · Elysia、Axum、FastAPI · PostgreSQL、MySQL、Redis |
+| 前端开发 | React、Vue、Next.js · Tailwind CSS、Vite |
+| Web3 | BNB Smart Chain (EVM), Solana · Safe wallets, SIWE · On-chain indexing |
+| 图形与游戏 | Three.js、WebGL · Unity、Unreal Engine、Godot · Blender、Sculta、Bob |
+| 系统与部署 | Linux（Ubuntu、Arch、Omarchy）、Shell · Docker · Nginx、Caddy |
 
-常用 Codex（ChatGPT）、Google Antigravity（Gemini）、Pi Agent 和 Claude Code（接入第三方模型）。<br>
+常用 Codex（ChatGPT）、Antigravity（Gemini）、Pi Agent 和 Claude Code。<br>
 截至 2026 年 12 月，个人使用、工具开发和项目交付的模型用量合计超过 **1,100 亿 Token**。
